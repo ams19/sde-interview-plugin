@@ -1,0 +1,8 @@
+{
+    "name": "sde-interview-plugin",
+    "description": "FAANG-style SDE interview prep and learning guide for DSA, LLD, and HLD. Use /dsa, /lld, or /hld for mock interviews, or /guide for free-form learning and discussion.",
+    "version": "1.2.0",
+    "author": {
+        "name": "Anmol Manik Singh"
+    }
+}
